@@ -1,0 +1,6 @@
+2026-03-01 10:00:01 INFO start
+2026-03-01 10:00:05 INFO ready
+2026-03-01 09:59:58 WARN late line from worker 2
+Traceback (most recent call last):
+2026-03-01 10:00:07 INFO tick
+2026-13-01 10:00:09 INFO bad month
